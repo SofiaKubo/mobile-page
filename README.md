@@ -19,4 +19,13 @@ It follows a component‑based structure and uses semantic HTML to ensure access
 
 ## Project Structure
 
-<pre> ``` . ├── fonts/ # EB Garamond & Inter font files and font-face declarations ├── images/ # SVG/PNG assets used across the layout ├── styles/ │ └── style.css # Main stylesheet organized by BEM components ├── .github/workflows # CI configuration (tests.yml) └── index.html # Landing page markup ``` </pre>
+```
+.
+├── fonts/              # EB Garamond & Inter font files and font-face declarations
+├── images/             # SVG/PNG assets used across the layout
+├── styles/
+│   └── style.css       # Main stylesheet organized by BEM components
+├── .github/workflows   # CI configuration (tests.yml)
+└── index.html          # Landing page markup
+
+```
